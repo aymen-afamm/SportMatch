@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors (Sports Theme - Orange/Red gradient) -->
+    <color name="primary">#FF6B35</color>
+    <color name="primary_container">#FFDBCC</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#3F1600</color>
+
+    <!-- Secondary Colors (Accent) -->
+    <color name="secondary">#00A6A6</color>
+    <color name="secondary_container">#B1F3F3</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#003C3C</color>
+
+    <!-- Tertiary Colors -->
+    <color name="tertiary">#946BA7</color>
+    <color name="tertiary_container">#F6D8FF</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="on_tertiary_container">#360D47</color>
+
+    <!-- Status Colors -->
+    <color name="error">#B3261E</color>
+    <color name="error_container">#F9DEDC</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#410E0B</color>
+
+    <!-- Background/Surface Colors -->
+    <color name="background">#FFFBFE</color>
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#F5DED5</color>
+    <color name="on_background">#201A1A</color>
+    <color name="on_surface">#201A1A</color>
+    <color name="on_surface_variant">#53433F</color>
+
+    <!-- Additional UI Colors -->
+    <color name="light_gray">#F0F0F0</color>
+    <color name="medium_gray">#CCCCCC</color>
+    <color name="dark_gray">#666666</color>
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+
+</resources>
+

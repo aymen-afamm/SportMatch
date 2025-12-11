@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- Splash Screen -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.matchingsport.ui.fragments.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/fragment_splash">
+        <action
+            android:id="@+id/action_splashFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_ageVerificationFragment"
+            app:destination="@id/ageVerificationFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splashFragment_to_discoveryFragment"
+            app:destination="@id/discoveryFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Authentication Flow -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.matchingsport.ui.fragments.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_signUpFragment"
+            app:destination="@id/signUpFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_ageVerificationFragment"
+            app:destination="@id/ageVerificationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signUpFragment"
+        android:name="com.example.matchingsport.ui.fragments.SignUpFragment"
+        android:label="Sign Up"
+        tools:layout="@layout/fragment_signup">
+        <action
+            android:id="@+id/action_signUpFragment_to_ageVerificationFragment"
+            app:destination="@id/ageVerificationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ageVerificationFragment"
+        android:name="com.example.matchingsport.ui.fragments.AgeVerificationFragment"
+        android:label="Age Verification"
+        tools:layout="@layout/fragment_age_verification">
+        <action
+            android:id="@+id/action_ageVerificationFragment_to_photoUploadFragment"
+            app:destination="@id/photoUploadFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/photoUploadFragment"
+        android:name="com.example.matchingsport.ui.fragments.PhotoUploadFragment"
+        android:label="Upload Photos"
+        tools:layout="@layout/fragment_photo_upload">
+        <action
+            android:id="@+id/action_photoUploadFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_photoUploadFragment_to_discoveryFragment"
+            app:destination="@id/discoveryFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.matchingsport.ui.fragments.EditProfileFragment"
+        android:label="Edit Profile"
+        tools:layout="@layout/fragment_edit_profile">
+        <action
+            android:id="@+id/action_editProfileFragment_to_editPreferencesFragment"
+            app:destination="@id/editPreferencesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/editPreferencesFragment"
+        android:name="com.example.matchingsport.ui.fragments.EditPreferencesFragment"
+        android:label="Edit Preferences"
+        tools:layout="@layout/fragment_edit_preferences">
+        <action
+            android:id="@+id/action_editPreferencesFragment_to_discoveryFragment"
+            app:destination="@id/discoveryFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Main App Flow -->
+    <fragment
+        android:id="@+id/discoveryFragment"
+        android:name="com.example.matchingsport.ui.fragments.DiscoveryFragment"
+        android:label="Discover"
+        tools:layout="@layout/fragment_discovery">
+        <action
+            android:id="@+id/action_discoveryFragment_to_matchesFragment"
+            app:destination="@id/matchesFragment" />
+        <action
+            android:id="@+id/action_discoveryFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_discoveryFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/matchesFragment"
+        android:name="com.example.matchingsport.ui.fragments.MatchesFragment"
+        android:label="Matches"
+        tools:layout="@layout/fragment_matches">
+        <action
+            android:id="@+id/action_matchesFragment_to_chatFragment"
+            app:destination="@id/chatFragment" />
+        <action
+            android:id="@+id/action_matchesFragment_to_discoveryFragment"
+            app:destination="@id/discoveryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.example.matchingsport.ui.fragments.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat">
+        <action
+            android:id="@+id/action_chatFragment_to_matchesFragment"
+            app:destination="@id/matchesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.matchingsport.ui.fragments.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profileFragment_to_discoveryFragment"
+            app:destination="@id/discoveryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.matchingsport.ui.fragments.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings">
+        <action
+            android:id="@+id/action_settingsFragment_to_discoveryFragment"
+            app:destination="@id/discoveryFragment" />
+        <action
+            android:id="@+id/action_settingsFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
+
+
